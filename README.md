@@ -22,8 +22,8 @@ Live prices come from the [GridStatus API](https://www.gridstatus.io), which ser
 You need Python 3.10 or newer. The repo bundles real PJM data for 6 Oct to 10 Dec 2026 (2 to 5 Nov are missing), so the first run needs no key.
 
 ```bash
-git clone https://github.com/lquai-ux/pjm-morning-congestion-brief.git
-cd pjm-morning-congestion-brief
+git clone https://github.com/lquai-ux/mn8-solar.git
+cd mn8-solar
 python3 -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
